@@ -10,7 +10,7 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)** c
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:** CSE / First Year (Division A)
 - **Academic Year:** 2026-2027
-- **GitHub:** [Add your GitHub profile or repository link]
+- **GitHub:** https://github.com/shivrajpatil0817-png/PPS---Self-Learning
 
 ## 📁 Repository Structure
 
